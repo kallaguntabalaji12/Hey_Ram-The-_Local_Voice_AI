@@ -2,6 +2,13 @@
 
 An always-listening, voice-activated, multilingual desktop AI assistant for Windows. **Hey Ram** uses a lightweight hybrid architecture—listening offline for the wake word **"Hey Ram"** and using the Google Gemini API and Microsoft Edge neural voices for fast Indian-language understanding, real-time PC control, and natural voice responses.
 
+## Project Status
+
+- **Status:** Windows desktop voice-assistant prototype
+- **Wake word:** Offline Vosk detection for "Hey Ram"
+- **AI integration:** Google Gemini API
+- **Current focus:** Reliability, privacy controls, testing, and cross-version compatibility
+
 ## Features
 
 - **Offline Wake-Word Detection:** Runs locally with low CPU and disk usage using Vosk (`vosk-model-small-en-in-0.4`).
